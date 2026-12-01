@@ -9,18 +9,18 @@ public:
                 ans[i][j]=matrix[i][j];
             }
             }
-        for(int i=0; i<n; i++){
+            for(int i=0; i<n; i++){
             for(int j=0; j<m; j++){
                 if(matrix[i][j]==0){
-                    for(int k=0; k<n; k++){
-                        ans[k][j]=0;
+                    for(int a=0; a<n; a++){
+                        ans[a][j]=0;
                     }
-                    for(int o=0; o<m; o++){
-                        ans[i][o]=0;
+                    for(int b=0; b<m; b++){
+                        ans[i][b]=0;
                     }
                 }
             }
         }
-        matrix=ans;     
+        matrix=ans;   
     }
 };
