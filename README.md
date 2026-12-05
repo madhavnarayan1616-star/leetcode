@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0054-spiral-matrix) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0015-3sum) |
+| [0047-permutations-ii](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0148-sort-list) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0257-binary-tree-paths) |
