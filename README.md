@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0567-permutation-in-string) |
 | [0767-reorganize-string](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0767-reorganize-string) |
 | [0796-rotate-string](https://github.com/madhavnarayan1616-star/leetcode/tree/master/0796-rotate-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/madhavnarayan1616-star/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/madhavnarayan1616-star/leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/madhavnarayan1616-star/leetcode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/madhavnarayan1616-star/leetcode/tree/master/3498-reverse-degree-of-a-string) |
